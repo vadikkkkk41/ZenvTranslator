@@ -4,9 +4,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>ZenvTranslator | ZENVORT</title>
+
+    <link rel="icon" type="image/png" href="zenvtranslator.png">
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
     <header>
@@ -17,32 +21,60 @@
     <main>
         <section class="welcome">
             <p class="tag">● ZENVORT LANGUAGE TECHNOLOGY</p>
-            <h1>Break language<br><span>barriers.</span></h1>
-            <p class="subtitle">Перекладай слова та відкривай світ без кордонів.</p>
+
+            <h1>
+                Break language<br>
+                <span>barriers.</span>
+            </h1>
+
+            <p class="subtitle">
+                Перекладай слова та відкривай світ без кордонів.
+            </p>
         </section>
 
         <section class="translator">
+
             <div class="language-bar">
                 <select id="sourceLang"></select>
-                <button id="swapBtn" title="Поміняти мови місцями">⇄</button>
+
+                <button id="swapBtn" title="Поміняти мови місцями">
+                    ⇄
+                </button>
+
                 <select id="targetLang"></select>
             </div>
 
             <div class="translation-area">
-                <textarea id="sourceText" placeholder="Введи текст для перекладу..."></textarea>
-                <div id="result" class="result">Твій переклад з'явиться тут...</div>
+                <textarea
+                    id="sourceText"
+                    placeholder="Введи текст для перекладу..."
+                ></textarea>
+
+                <div id="result" class="result">
+                    Твій переклад з'явиться тут...
+                </div>
             </div>
 
             <div class="actions">
-                <button id="translateBtn">Перекласти →</button>
-                <button id="copyBtn">Копіювати</button>
+                <button id="translateBtn">
+                    Перекласти →
+                </button>
+
+                <button id="copyBtn">
+                    Копіювати
+                </button>
             </div>
+
             <p id="status"></p>
+
         </section>
     </main>
 
-    <footer>© 2026 ZENVORT · ALL RIGHTS RESERVED</footer>
+    <footer>
+        © 2026 ZENVORT · ALL RIGHTS RESERVED
+    </footer>
 
     <script src="script.js"></script>
+
 </body>
 </html>
